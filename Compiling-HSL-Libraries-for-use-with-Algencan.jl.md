@@ -29,15 +29,15 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 1. Compile MA57.
     ```bash
     cd hsl_ma57-5.2.0
-    mkdir compiled_for_algencan
-    ./configure --with-metis=$METISSOURCE/libmetis.a --prefix=$PWD/compiled_for_algencan CFLAGS=-fPIC FCFLAGS=-fPIC 
+    ./configure --with-metis=$METISSOURCE/libmetis.a --prefix=$PWD CFLAGS=-fPIC FCFLAGS=-fPIC 
     make
     make install
+    export MA57PATH=$PWD
     ```
     Obs: Note that we use the `$METISSOURCE` variable that was defined above to point to the METIS source.
 
-    Obs2: If you want you can run a `make check` to check the compilation.
+    Obs2: If you want you can run a `make check` to verify the compilation.
 
 
-
+1. 
 
