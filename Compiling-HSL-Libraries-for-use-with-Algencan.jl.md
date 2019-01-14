@@ -38,6 +38,5 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 
     Obs2: If you want you can run a `make check` to verify the compilation.
 
-
 1. 
 
