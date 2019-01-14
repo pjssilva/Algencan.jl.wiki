@@ -1,3 +1,3 @@
 Welcome to the Algencan.jl wiki!
 
-* CompilingHSLLibraries
+* [Compile HSL](Compiling-HSL-Libraries-for-use-with-Algencan.jl)
