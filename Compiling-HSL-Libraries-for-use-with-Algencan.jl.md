@@ -33,7 +33,7 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
     export MA57PATH=$PWD
     cd ..
     ```
-    Obs: Note that we use the `$METISSOURCE` variable that was defined above to point to the METIS source.
+    Obs: Note that we use the `$METISPATH` variable that was defined above to point to the METIS source.
 
     Obs2: If you want you can run a `make check` to verify the compilation.
 
