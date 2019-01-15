@@ -33,10 +33,41 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
     make
     make install
     export MA57PATH=$PWD
+    cd ..
     ```
     Obs: Note that we use the `$METISSOURCE` variable that was defined above to point to the METIS source.
 
     Obs2: If you want you can run a `make check` to verify the compilation.
 
-1. 
+1. Unpack `Algencan-3.1.1.tgz`, apply the patch and compile.
+    ```bash
+    cd algencan-3.1.1
+    patch -p1 < ../patch_algencan.txt
+    make
+    ```
+    Obs: You may want to test Algencan with a CUTEst problem.
+
+1. Generate the shared library. From the top Algencan dir do:
+    ```bash
+    cd lib
+    gfortran -shared -o libalgencan.so -Wl,--whole-archive libalgencan.a -Wl,--no-whole-archive -l gfortran
+    export ALGENCAN_LIB_DIR=$PWD
+    ``` 
+
+Now you can install Algencan.jl using in the package mode of Julia's REPL
+```julia
+add Algencan
+```
+
+Obs: If you installed Algencan before and compiled a new shared library it is better to uninstall it, garbage collect and then install it witht eh `ALGENCAN_LIB_DIR` pointing to the newly compiled library.
+```julia
+rm Algencan
+gc
+add Algencan
+```
+
+
+    
+    
+    
 
