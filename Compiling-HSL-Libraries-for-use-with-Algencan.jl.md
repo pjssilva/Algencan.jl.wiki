@@ -4,7 +4,9 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 
 1. Get the latest version of 4.0.X METIS from <http://glaros.dtc.umn.edu/gkhome/fsroot/sw/metis/OLD>. In my case I got the file `metis-4.0.3.tar.gz`.
 
-1. Put the sources obtained above in a new directory that you created only for the compilation and move there.
+1. Grab the patches from the Algencan.jl project page (it is in the deps/patches subdir).
+
+1. Put the sources and patches obtained above in a new directory that you created only for the compilation and move there.
 
 1. Unpack metis, compile it with `-fPIC` and save in the METISPATH variable its location. I did
     ```bash
@@ -18,14 +20,10 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 1. Unpack `hsl_ma57-5.2.0.tar.gz` and patch it using the `fix-hsl_ma57.sh` utility from Algencan source code. In my case I did
     ```bash
     tar xvf hsl_ma57-5.2.0.tar.gz
-    cp $ALGENCANSOURCE/sources/hsl/fix-hsl_ma57.sh hsl_ma57-5.2.0/src/
     cd hsl_ma57-5.2.0/src/
-    ./fix-hsl_ma57.sh hsl_ma57d.f90
-    mv hsl_lma57d.f90 hsl_ma57d.f90
+    patch -p1 < ../patch_ma57.txt
     cd ..
     ``` 
-    Obs: In the future I plan to reduce this to apply a patch.
-
 1. Compile MA57.
     ```bash
     cd hsl_ma57-5.2.0
