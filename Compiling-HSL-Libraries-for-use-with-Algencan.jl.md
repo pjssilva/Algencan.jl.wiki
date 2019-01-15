@@ -58,9 +58,7 @@ Now you can install Algencan.jl using in the package mode of Julia's REPL
 julia> using Algencan
 ```
 
-Obs: You should then 
-
-Obs2: If you installed Algencan before and compiled a new shared library it is better to uninstall it, garbage collect and then install it witht eh `ALGENCAN_LIB_DIR` pointing to the newly compiled library.
+Obs: If you installed Algencan before and compiled a new shared library it is better to uninstall it, garbage collect and then install it witht eh `ALGENCAN_LIB_DIR` pointing to the newly compiled library.
 ```julia
 (v1.0) pkg> rm Algencan
 (v1.0) pkg> gc
