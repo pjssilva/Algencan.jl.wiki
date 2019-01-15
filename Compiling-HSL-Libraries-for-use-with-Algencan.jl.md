@@ -56,14 +56,17 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 
 Now you can install Algencan.jl using in the package mode of Julia's REPL
 ```julia
-add Algencan
+(1.0) pkg> add Algencan
+julia> using Algencan
 ```
 
-Obs: If you installed Algencan before and compiled a new shared library it is better to uninstall it, garbage collect and then install it witht eh `ALGENCAN_LIB_DIR` pointing to the newly compiled library.
+Obs: You should then 
+
+Obs2: If you installed Algencan before and compiled a new shared library it is better to uninstall it, garbage collect and then install it witht eh `ALGENCAN_LIB_DIR` pointing to the newly compiled library.
 ```julia
-rm Algencan
-gc
-add Algencan
+(v1.0) pkg> rm Algencan
+(v1.0) pkg> gc
+(v1.0) pkg> add Algencan
 ```
 
 
