@@ -58,6 +58,7 @@ Obs: If you installed Algencan before and compiled a new shared library it is be
 (v1.0) pkg> rm Algencan
 (v1.0) pkg> gc
 (v1.0) pkg> add Algencan
+julia> using Algencan
 ```
 
 
