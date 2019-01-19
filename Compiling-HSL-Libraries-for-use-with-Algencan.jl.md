@@ -22,7 +22,7 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
     tar xvf hsl_ma57-5.2.0.tar.gz
     cd hsl_ma57-5.2.0
     patch -p1 < ../patch_ma57.txt
-    ./configure --with-metis=$METISPATH/libmetis.a --prefix=$PWD CFLAGS=-fPIC FCFLAGS=-fPIC 
+    ./configure --with-metis=$METISPATH/libmetis.a --prefix=$PWD CFLAGS=-fPIC FCFLAGS=-fPIC FFLAGS=-fPIC
     make
     make install
     export MA57PATH=$PWD
