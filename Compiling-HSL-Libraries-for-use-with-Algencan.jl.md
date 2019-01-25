@@ -43,7 +43,7 @@ This page documents how to compile HSL MA57 to use with Algencan (only MA57 for 
 1. Generate the shared library. From the top Algencan dir do:
     ```bash
     cd lib
-    gfortran -shared -o libalgencan.so -Wl,--whole-archive libalgencan.a -Wl,--no-whole-archive -l gfortran
+    gfortran -shared -o libalgencan.so -Wl,--whole-archive libalgencan.a -Wl,--no-whole-archive -l gfortran -lblas -llapack
     export ALGENCAN_LIB_DIR=$PWD
     ``` 
 
